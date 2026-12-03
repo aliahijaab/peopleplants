@@ -1,8 +1,13 @@
-title: Just the Docs Template
-description: A starter template for a Jeykll site using the Just the Docs theme!
+title: People, Plants, and Palestine
+description: A Research Guide to Palestinian Ethnoecologies
 theme: just-the-docs
 
-url: https://just-the-docs.github.io
+url: https://aliahijaab.github.io/palestinian-ethnoecologies
+
+search_enabled: true
+
+heading_anchors: true
 
 aux_links:
-  Template Repository: https://github.com/just-the-docs/just-the-docs-template
+  Template Repository: https://github.com/aliahijaab/palestinian-ethnoecologies
+
